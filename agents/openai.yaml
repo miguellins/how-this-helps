@@ -1,0 +1,4 @@
+interface:
+  display_name: "How This Helps"
+  short_description: "Map software tools to your engineering goals"
+  default_prompt: "Use $how-this-helps to explain how this repository or software tool fits my profile."
